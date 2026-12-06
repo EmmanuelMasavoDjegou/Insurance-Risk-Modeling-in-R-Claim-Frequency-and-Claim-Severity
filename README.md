@@ -2,7 +2,7 @@
   <img src="images/banner.png" alt="Insurance Risk Modeling in R: claim frequency times claim severity equals pure premium" width="100%">
 </p>
 
-# Insurance Risk Modeling in R: Claim Frequency and Claim Severity
+## Insurance Risk Modeling in R: Claim Frequency and Claim Severity
 
 A teaching case study on **generalized linear models (GLMs)** for car insurance data:
 
