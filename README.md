@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/banner.png" alt="Insurance Risk Modeling in R: claim frequency times claim severity equals pure premium" width="100%">
+</p>
+
 # Insurance Risk Modeling in R: Claim Frequency and Claim Severity
 
 A teaching case study on **generalized linear models (GLMs)** for car insurance data:
@@ -21,6 +25,7 @@ Chapters 14 (Introduction to GLMs) and 17 (Models for zero-inflated data).
 |---|---|
 | `insurance_case_study.R` | Simulates the data, fits all models, prints the results, saves plots to `figures/` |
 | `make_slide_figures.R` | Runs the case study, then draws the figures used in the slides (`figures/fig_*.png`) |
+| `images/banner.png` | Header image for this README (charts drawn from the simulated data) |
 
 ## How to run
 

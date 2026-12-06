@@ -1,0 +1,13 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Ruserdata
+
+# Generated output (recreate by running the scripts)
+figures/
+
+# OS
+.DS_Store
+Thumbs.db
